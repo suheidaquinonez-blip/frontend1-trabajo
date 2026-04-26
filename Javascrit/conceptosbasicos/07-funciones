@@ -1,0 +1,59 @@
+/*function funcionSaludo(){
+    console.log("¡Hola clase!\n")
+}
+funcionSaludo()
+
+
+for (let i = 0; i < 5; i ++) {
+
+}
+funcionSaludo()
+
+
+
+let despedir = function(){
+    console.log("Chaolin")
+};
+
+despedir()*/
+
+/*
+function funcionParametros(name, apellido){
+    console.log(hola, ${name} ${apellido})
+}
+funcionParametros ("Genesis", "Quiñonez")*/
+
+
+//suma
+
+/*function suma(a=0,b=0){
+    console.log(a+b)
+}
+suma(5,10)
+suma(20,10)
+suma(30,10)
+suma(5)
+suma(0)*/
+
+/*function funcionParametros(name="usuario" , apellido="desconocido"){
+    console.log(name , apellido)
+
+}
+funcionParametros("Genesis","Quiñonez")*/
+
+/*Crea una funcion que reciba un array de notas, usa for para sumarlas,
+devuelve el promedio y di si aprueba (>=3.0) o no*/
+
+function promedioNotas(notas) {
+    let suma = 0;
+    for (let i = 0; i < notas.length; i++) {
+        suma += notas[i];
+    }
+    let promedio = suma / notas.length;
+    console.log("Promedio:", promedio);
+    if (promedio >= 3.0) {
+        console.log("Aprueba");
+    } else {
+        console.log("No aprueba");
+    }
+}
