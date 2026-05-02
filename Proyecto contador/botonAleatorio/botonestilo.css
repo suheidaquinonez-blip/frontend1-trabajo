@@ -1,0 +1,50 @@
+
+body {
+  margin: 0;                    /* Quita márgenes por defecto del navegador */
+  height: 100vh;                /* Ocupa toda la altura de la pantalla */
+  display: flex;                /* Activa flexbox para centrar */
+  justify-content: center;      /* Centra horizontalmente */
+  align-items: center;          /* Centra verticalmente */
+  background-color: #3498db;    /* Color inicial de fondo */
+  transition: background-color 0.4s ease; /* Animación suave al cambiar color */
+  font-family: Arial, sans-serif;
+}
+ 
+/* Tarjeta blanca del centro */
+.tarjeta {
+  background-color: white;
+  padding: 40px 60px;
+  border-radius: 12px;
+  text-align: center;
+}
+ 
+/* Texto que muestra el código del color */
+.codigo-color {
+  font-size: 48px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+ 
+/* Botón */
+.boton {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  font-size: 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+ 
+/* Cuando el mouse pasa encima del botón */
+.boton:hover {
+  opacity: 0.9;
+}
+ 
+/* Cuando el botón es presionado */
+.boton:active {
+  transform: scale(0.97);
+}

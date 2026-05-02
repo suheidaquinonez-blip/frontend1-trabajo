@@ -6,20 +6,20 @@ function aumentar() {
     alerta();
 }
 
-const disminuir = () => {
+function disminuir() {
     cuenta--;
     document.getElementById("numero").innerHTML = cuenta;
     alerta();
 }
 
-const reiniciar = () => {
+function reiniciar() {
     cuenta = 0;
     document.getElementById("numero").innerHTML = cuenta;
     document.getElementById("numero").style.color = "black";
     alerta();
 }
   
-// alert color rojo si el numero es mayor a 10
+// alert color rojo si llegamos a 10 ,si bajamos o subimos de 10 el color vuelve a un color normal
  function alerta() {
     if (cuenta === 10) {
         alert("El número es igual o mayor a 10");
